@@ -1,2 +1,2 @@
 :HL["/riskcuratorrecord/_next/static/chunks/3msptv1oke9ay.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"slug","param":{"type":"d","key":"steakhouse-financial","siblings":["events","info"]},"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"uvGwD4kwyGqusQh4zIuF5"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"slug","param":{"type":"d","key":"steakhouse-financial","siblings":["events","info"]},"prefetchHints":4160,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}},"staleTime":300,"buildId":"NxD_c7779izuv0AZIcmRO"}
