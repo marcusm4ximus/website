@@ -1,11 +1,11 @@
 1:"$Sreact.fragment"
-2:I[55769,["/riskcuratorrecord/_next/static/chunks/1du28zfpr3r6t.js","/riskcuratorrecord/_next/static/chunks/05-yt2by08q49.js"],"CuratorGrid"]
-3:I[97367,["/riskcuratorrecord/_next/static/chunks/1du28zfpr3r6t.js"],"OutletBoundary"]
+2:I[55769,["/riskcuratorrecord/_next/static/chunks/0f2bbo6blga6f.js","/riskcuratorrecord/_next/static/chunks/05-yt2by08q49.js"],"CuratorGrid"]
+3:I[97367,["/riskcuratorrecord/_next/static/chunks/0f2bbo6blga6f.js"],"OutletBoundary"]
 4:"$Sreact.suspense"
-8:I[97367,["/riskcuratorrecord/_next/static/chunks/1du28zfpr3r6t.js"],"ViewportBoundary"]
-9:I[97367,["/riskcuratorrecord/_next/static/chunks/1du28zfpr3r6t.js"],"MetadataBoundary"]
+8:I[97367,["/riskcuratorrecord/_next/static/chunks/0f2bbo6blga6f.js"],"ViewportBoundary"]
+9:I[97367,["/riskcuratorrecord/_next/static/chunks/0f2bbo6blga6f.js"],"MetadataBoundary"]
 7:X
-0:{"buildId":"v0QDNjT2dBB8NioeYn5MW","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/riskcuratorrecord/_next/static/chunks/05-yt2by08q49.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Risk Curator Record"}],["$","meta","1",{"name":"description","content":"A registry of curator incidents."}]]}]}]}],null]}],"isPartial":"$@a","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@b","rootVaryParams":null,"needsRuntimeRequest":"$@c"}
+0:{"buildId":"uvGwD4kwyGqusQh4zIuF5","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","script","script-0",{"src":"/riskcuratorrecord/_next/static/chunks/05-yt2by08q49.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Risk Curator Record"}],["$","meta","1",{"name":"description","content":"A registry of curator incidents."}]]}]}]}],null]}],"isPartial":"$@a","staleTime":"$7","varyParams":null}],"isUpgradeableISRFallback":false,"a":"$@b","rootVaryParams":null,"needsRuntimeRequest":"$@c"}
 5:null
 c:true
 7:300
